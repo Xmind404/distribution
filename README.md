@@ -27,7 +27,7 @@ The purpose of this project is to maintain, modify, and improve the existing sou
 
 This repository contains my own modifications and improvements, including:
 
-* Include: Newest my Build of LineageOS: lineage-22.2-20260805-UNOFFICIAL-athena
+* Include: Newest my Build of LineageOS: lineage-24.0-UNOFFICIAL-athena
 
 All changes introduced in this repository are my own work unless explicitly stated otherwise.
 
