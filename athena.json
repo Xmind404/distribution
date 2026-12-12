@@ -1,13 +1,3 @@
 {
-  "response": [
-    {
-      "datetime": ,
-      "filename": "",
-      "id": "",
-      "romtype": "unofficial",
-      "size": ,
-      "url": "",
-      "version": "22.2"
-    }
-  ]
+  "response": []
 }
